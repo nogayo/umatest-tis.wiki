@@ -1,6 +1,6 @@
 estos son algunos comandos que deben tomar en cuenta en git:
 
-**git status ** // _les indica en que estado esta sus modificaciones en su repo local (o su maquina)_
+****git status** ** // _les indica en que estado esta sus modificaciones en su repo local (o su maquina)_
 **git add . ** // _confirma  los cambios que han realizado en su maquina local_
 **git commit -m "su mensaje " ** // _les indica que ha confirmado sus cambios para subir a su repo (nube o fork)_
 
